@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Dragon Ball - Resumen</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="db-bg">
+<header class="db-header">
+<img src="./img/Dragon-Ball-Logo-Transparent-Background.png" alt="Dragon Ball" class="db-logo">
+<nav>
+<a href="index.html">Resumen</a>
+<a href="extra.html">Favoritos</a>
+</nav>
+</header>
+
+
+<main>
+<h2 class="db-title">Personajes</h2>
+
+
+<!-- Filtros -->
+<div class="filters">
+<input type="text" id="search" placeholder="Buscar por nombre...">
+<select id="raceFilter">
+<option value="">Todas las Razas</option>
+<option value="Saiyan">Saiyan</option>
+<option value="Humano">Humano</option>
+<option value="Namekiano">Namekiano</option>
+<option value="Android">Android</option>
+</select>
+</div>
+
+
+<div id="characters-list" class="grid"></div>
+</main>
+
+
+<script src="js/api.js"></script>
+<script src="js/listado.js"></script>
+</body>
+</html>

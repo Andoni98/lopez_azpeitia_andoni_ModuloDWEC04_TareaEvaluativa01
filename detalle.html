@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Dragon Ball - Detalle</title>
+<link rel="stylesheet" href="css/styles.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body class="db-bg">
+<header class="db-header">
+<div class="header-left">
+<img src="img/Dragon-Ball-Logo-Transparent-Background.png" alt="Logo" class="db-logo">
+</div>
+<nav>
+<a href="index.html">Resumen</a>
+<a href="extra.html">Favoritos</a>
+</nav>
+</header>
+
+
+<main>
+<div id="character-detail" class="detail-box db-card"></div>
+
+
+<h3 class="db-title">Max Ki comparativo por raza</h3>
+
+
+<div class="chart-controls">
+<button id="line-btn" class="db-btn">Línea</button>
+<button id="bar-btn" class="db-btn">Barras</button>
+</div>
+
+
+<canvas id="powerChart" class="db-chart"></canvas>
+</main>
+
+
+<footer>
+<img src="img/dragonballs.png" alt="Bolas" class="dragonballs">
+</footer>
+
+
+<script src="js/api.js"></script>
+<script src="js/detalle.js"></script>
+</body>
+</html>

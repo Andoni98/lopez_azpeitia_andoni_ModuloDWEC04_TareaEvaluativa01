@@ -1,0 +1,160 @@
+/* Fondo general */
+body.db-bg {
+  background: url('../img/db-background.jpg') no-repeat center center fixed;
+  background-size: cover;
+  font-family: 'Segoe UI', sans-serif;
+  color: #fff;
+  margin: 0;
+}
+
+/* Header */
+.db-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(90deg, #000 0%, #440000 50%, #000 100%);
+  padding: 15px 30px;
+  border-bottom: 5px solid #ff8c00;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.6);
+}
+.header-left {
+  display: flex;
+  align-items: center;
+}
+.db-logo {
+  width: 160px;
+  height: auto;
+  display: block;
+  object-fit: contain;
+  filter: drop-shadow(0 0 10px orange);
+  margin-right: 15px;
+}
+nav a {
+  color: orange;
+  font-weight: bold;
+  margin: 0 15px;
+  text-decoration: none;
+  font-size: 18px;
+}
+nav a:hover {
+  color: #ffd479;
+}
+
+/* Títulos */
+.db-title, .section-title {
+  text-align: center;
+  font-size: 32px;
+  color: #ffd479;
+  margin-top: 20px;
+  text-shadow: 3px 3px 0 #000;
+}
+
+/* Tarjetas de personajes */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+.card, .db-card {
+  background: rgba(0, 0, 0, 0.7);
+  padding: 15px;
+  border-radius: 10px;
+  border: 2px solid orange;
+  cursor: pointer;
+}
+/* Solo index y extra cards tienen hover */
+body:not(.db-detail) .card:hover, body:not(.db-detail) .db-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px orange;
+}
+.card img, .db-card img {
+  width: 180px;
+  height: 180px;
+  object-fit: contain;
+  background-color: #fff;
+  padding: 8px;
+  border-radius: 10px;
+  display: block;
+  margin: 0 auto;
+}
+.card h3, .db-card h3 {
+  color: #ffd479;
+  margin-top: 10px;
+  text-shadow: 2px 2px 0 #000;
+}
+
+/* Filtros */
+.filters {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 20px;
+}
+.filters input,
+.filters select, .db-input {
+  padding: 10px;
+  border-radius: 5px;
+  border: 2px solid orange;
+  background: rgba(0, 0, 0, 0.6);
+  color: #ffd479;
+  font-size: 16px;
+}
+.filters input::placeholder, .db-input::placeholder {
+  color: #ffce84;
+}
+
+/* Gráficos */
+.db-chart {
+  background: rgba(0,0,0,0.7);
+  border-radius: 10px;
+  padding: 10px;
+  margin: 20px auto;
+  max-width: 900px;
+}
+.db-btn {
+  padding: 8px 15px;
+  margin: 10px;
+  cursor: pointer;
+  border: 2px solid orange;
+  border-radius: 5px;
+  background: rgba(0,0,0,0.6);
+  color: #ffd479;
+  font-weight: bold;
+}
+.db-btn:hover {
+  background: rgba(255,140,0,0.7);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+}
+footer .dragonballs {
+  width: 250px;
+  max-width: 80%;
+}
+
+/* Detalle de personaje */
+.detail-box {
+  background: rgba(0,0,0,0.7);
+  border: 2px solid orange;
+  border-radius: 10px;
+  padding: 15px;
+  margin: 20px auto;
+  max-width: 600px;
+}
+.detail-box img {
+  width: 180px;
+  height: 180px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+  border-radius: 10px;
+}
+.detail-box p {
+  color: #ffd479;
+  font-size: 16px;
+  margin: 5px 0;
+}
